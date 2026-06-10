@@ -1,11 +1,11 @@
 import { Component } from '@angular/core';
-import { SaveLinkDirective } from "../save-link.directive";
+import { SafeLinkDirective } from '../safe-link.directive';
 
 @Component({
   selector: 'app-learning-resources',
   templateUrl: './learning-resources.component.html',
   styleUrl: './learning-resources.component.css',
   standalone: true,
-  imports: [SaveLinkDirective],
+  imports: [SafeLinkDirective],
 })
 export class LearningResourcesComponent {}
